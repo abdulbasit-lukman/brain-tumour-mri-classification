@@ -1,0 +1,524 @@
+{
+  "dataset": {
+    "slices": 3064,
+    "patients": 233,
+    "meningioma": 708,
+    "glioma": 1426,
+    "pituitary": 930
+  },
+  "splits": {
+    "val": {
+      "slices": 446,
+      "patients": 34,
+      "meningioma": 74,
+      "glioma": 219,
+      "pituitary": 153,
+      "metrics": {
+        "accuracy": 0.8587443946188341,
+        "balanced_accuracy": 0.8481555689452547,
+        "macro_precision": 0.8170847654225911,
+        "macro_recall": 0.8481555689452547,
+        "macro_f1": 0.8265109263741275,
+        "weighted_f1": 0.864499716634209,
+        "roc_auc_macro_ovr": 0.9575005280874381,
+        "per_class": {
+          "meningioma": {
+            "support": 74,
+            "precision": 0.5816326530612245,
+            "recall_sensitivity": 0.7702702702702703,
+            "specificity_one_vs_rest": 0.8897849462365591,
+            "f1": 0.6627906976744186
+          },
+          "glioma": {
+            "support": 219,
+            "precision": 0.9576719576719577,
+            "recall_sensitivity": 0.8264840182648402,
+            "specificity_one_vs_rest": 0.9647577092511013,
+            "f1": 0.8872549019607843
+          },
+          "pituitary": {
+            "support": 153,
+            "precision": 0.9119496855345912,
+            "recall_sensitivity": 0.9477124183006536,
+            "specificity_one_vs_rest": 0.9522184300341296,
+            "f1": 0.9294871794871795
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "meningioma",
+            "glioma",
+            "pituitary"
+          ],
+          "matrix_rows_true_cols_pred": [
+            [
+              57,
+              7,
+              10
+            ],
+            [
+              34,
+              181,
+              4
+            ],
+            [
+              7,
+              1,
+              145
+            ]
+          ]
+        }
+      },
+      "patient_level": {
+        "patients": 34,
+        "accuracy_mean_prob_aggregation": 0.8823529411764706,
+        "correct_patients": 30
+      }
+    },
+    "test": {
+      "slices": 498,
+      "patients": 37,
+      "meningioma": 117,
+      "glioma": 222,
+      "pituitary": 159,
+      "metrics": {
+        "accuracy": 0.8714859437751004,
+        "balanced_accuracy": 0.839854368156255,
+        "macro_precision": 0.8604631396547564,
+        "macro_recall": 0.839854368156255,
+        "macro_f1": 0.8457981180373818,
+        "weighted_f1": 0.8659390769995767,
+        "roc_auc_macro_ovr": 0.9672914721896287,
+        "per_class": {
+          "meningioma": {
+            "support": 117,
+            "precision": 0.8021978021978022,
+            "recall_sensitivity": 0.6239316239316239,
+            "specificity_one_vs_rest": 0.952755905511811,
+            "f1": 0.7019230769230769
+          },
+          "glioma": {
+            "support": 222,
+            "precision": 0.875,
+            "recall_sensitivity": 0.9459459459459459,
+            "specificity_one_vs_rest": 0.8913043478260869,
+            "f1": 0.9090909090909091
+          },
+          "pituitary": {
+            "support": 159,
+            "precision": 0.9041916167664671,
+            "recall_sensitivity": 0.949685534591195,
+            "specificity_one_vs_rest": 0.9528023598820059,
+            "f1": 0.9263803680981595
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "meningioma",
+            "glioma",
+            "pituitary"
+          ],
+          "matrix_rows_true_cols_pred": [
+            [
+              73,
+              29,
+              15
+            ],
+            [
+              11,
+              210,
+              1
+            ],
+            [
+              7,
+              1,
+              151
+            ]
+          ]
+        }
+      },
+      "patient_level": {
+        "patients": 37,
+        "accuracy_mean_prob_aggregation": 0.8918918918918919,
+        "correct_patients": 33
+      }
+    },
+    "train": {
+      "slices": 2120,
+      "patients": 162,
+      "meningioma": 517,
+      "glioma": 985,
+      "pituitary": 618
+    }
+  },
+  "split_patients": {
+    "train": [
+      "100360",
+      "100416",
+      "100572",
+      "100639",
+      "100920",
+      "101016",
+      "101017",
+      "101020",
+      "101029",
+      "101082",
+      "101145",
+      "101305",
+      "101384",
+      "101724",
+      "101797",
+      "102075",
+      "102420",
+      "102648",
+      "102669",
+      "102935",
+      "102960",
+      "102985",
+      "103046",
+      "103257",
+      "103478",
+      "103582",
+      "103670",
+      "103673",
+      "104019",
+      "104167",
+      "104281",
+      "104558",
+      "104912",
+      "105187",
+      "105374",
+      "105538",
+      "105555",
+      "105653",
+      "105936",
+      "105937",
+      "106284",
+      "106442",
+      "106494",
+      "106534",
+      "106592",
+      "106665",
+      "106720",
+      "106914",
+      "107190",
+      "107248",
+      "107429",
+      "107505",
+      "107743",
+      "107747",
+      "108479",
+      "108514",
+      "108590",
+      "108858",
+      "108931",
+      "108945",
+      "109411",
+      "109898",
+      "109968",
+      "110116",
+      "110537",
+      "110808",
+      "110993",
+      "111077",
+      "111125",
+      "111532",
+      "111710",
+      "111785",
+      "112002",
+      "112027",
+      "112062",
+      "112074",
+      "112105",
+      "112648",
+      "112649",
+      "112650",
+      "112746",
+      "113098",
+      "113274",
+      "113435",
+      "113554",
+      "113614",
+      "113805",
+      "113971",
+      "114018",
+      "114040",
+      "114094",
+      "58392",
+      "88670",
+      "93329",
+      "93825",
+      "94731",
+      "95969",
+      "97374",
+      "97416",
+      "97481",
+      "97599",
+      "97609",
+      "97737",
+      "97875",
+      "97890",
+      "97943",
+      "98241",
+      "98871",
+      "98874",
+      "98995",
+      "99162",
+      "99223",
+      "99288",
+      "99308",
+      "99815",
+      "MR024780D",
+      "MR024780E",
+      "MR024780G",
+      "MR026175C",
+      "MR026175E",
+      "MR029209E",
+      "MR029209G",
+      "MR029209I",
+      "MR031409B",
+      "MR032322C",
+      "MR033389B",
+      "MR033420",
+      "MR034694",
+      "MR034997",
+      "MR036496B",
+      "MR037458B",
+      "MR037458C",
+      "MR038469",
+      "MR039473B",
+      "MR040240C",
+      "MR040240D",
+      "MR048294B",
+      "MR048297",
+      "MR048621B",
+      "MR048944",
+      "MR048944B",
+      "MR048994",
+      "MR048994B",
+      "MR049019C",
+      "MR049242C",
+      "MR049453",
+      "MR049942B",
+      "MR050135B",
+      "MR050687",
+      "MR050687C",
+      "MR050791B",
+      "MR051644B",
+      "MR051651",
+      "MR051796",
+      "MR051796B",
+      "MR052550",
+      "MR052585B",
+      "MR053110B",
+      "MR053110E",
+      "MR053241C",
+      "MR054683",
+      "MR054875"
+    ],
+    "val": [
+      "100820",
+      "101127",
+      "102446",
+      "102675",
+      "103148",
+      "103671",
+      "104684",
+      "104695",
+      "106062",
+      "108550",
+      "109350",
+      "109769",
+      "111696",
+      "112552",
+      "113741",
+      "114361",
+      "88510",
+      "90284",
+      "96587",
+      "97461",
+      "97607",
+      "97793",
+      "98652",
+      "98992",
+      "99017",
+      "MR047953C",
+      "MR048294",
+      "MR049019G",
+      "MR049104",
+      "MR049104B",
+      "MR049142",
+      "MR049453B",
+      "MR051644",
+      "MR051644C"
+    ],
+    "test": [
+      "101801",
+      "102714",
+      "102818",
+      "102929",
+      "103731",
+      "103837",
+      "103925",
+      "105475",
+      "105638",
+      "107494",
+      "107495",
+      "107946",
+      "109471",
+      "110518",
+      "111075",
+      "111366",
+      "112252",
+      "112847",
+      "114359",
+      "114417",
+      "53669",
+      "92897",
+      "95142",
+      "98472",
+      "98889",
+      "99089",
+      "MR017260F",
+      "MR024780B",
+      "MR039473",
+      "MR040240",
+      "MR040240B",
+      "MR049358",
+      "MR051461",
+      "MR051461B",
+      "MR051586",
+      "MR051651B",
+      "MR056144"
+    ]
+  },
+  "random_split_test": {
+    "slices": 461,
+    "patients": 175,
+    "meningioma": 98,
+    "glioma": 219,
+    "pituitary": 144,
+    "metrics": {
+      "accuracy": 0.9002169197396963,
+      "balanced_accuracy": 0.8852642655235611,
+      "macro_precision": 0.8824029159385276,
+      "macro_recall": 0.8852642655235611,
+      "macro_f1": 0.8837638843665845,
+      "weighted_f1": 0.9006965496374479,
+      "roc_auc_macro_ovr": 0.9764840749495733,
+      "per_class": {
+        "meningioma": {
+          "support": 98,
+          "precision": 0.7722772277227723,
+          "recall_sensitivity": 0.7959183673469388,
+          "specificity_one_vs_rest": 0.9366391184573003,
+          "f1": 0.7839195979899497
+        },
+        "glioma": {
+          "support": 219,
+          "precision": 0.9308755760368663,
+          "recall_sensitivity": 0.9223744292237442,
+          "specificity_one_vs_rest": 0.9380165289256198,
+          "f1": 0.926605504587156
+        },
+        "pituitary": {
+          "support": 144,
+          "precision": 0.9440559440559441,
+          "recall_sensitivity": 0.9375,
+          "specificity_one_vs_rest": 0.9747634069400631,
+          "f1": 0.9407665505226481
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "meningioma",
+          "glioma",
+          "pituitary"
+        ],
+        "matrix_rows_true_cols_pred": [
+          [
+            78,
+            13,
+            7
+          ],
+          [
+            16,
+            202,
+            1
+          ],
+          [
+            7,
+            2,
+            135
+          ]
+        ]
+      }
+    },
+    "note": "Naive slice-level split: slices from the same patients appear in train and test (leakage). Shown only to quantify the leakage effect."
+  },
+  "model": {
+    "backbone": "MobileNetV2 (ImageNet-pretrained, frozen), 224x224 input",
+    "head": "Multinomial logistic regression (C=1.0, class_weight=balanced) on standardised 1280-d pooled features",
+    "augmentation": "Horizontal flip (training split only, via flipped features)",
+    "seed": 42,
+    "smoke_run": false
+  },
+  "gradcam_examples": [
+    {
+      "caption": "meningioma, correct",
+      "slice_id": 650,
+      "patient": "114359",
+      "true_class": "meningioma",
+      "predicted_class": "meningioma",
+      "probabilities": {
+        "meningioma": 1.0,
+        "glioma": 2.9070361673433354e-09,
+        "pituitary": 9.109056842149243e-10
+      }
+    },
+    {
+      "caption": "glioma, correct",
+      "slice_id": 2384,
+      "patient": "MR017260F",
+      "true_class": "glioma",
+      "predicted_class": "glioma",
+      "probabilities": {
+        "meningioma": 3.972875153857025e-11,
+        "glioma": 1.0,
+        "pituitary": 2.096605875023805e-12
+      }
+    },
+    {
+      "caption": "pituitary, correct",
+      "slice_id": 983,
+      "patient": "111075",
+      "true_class": "pituitary",
+      "predicted_class": "pituitary",
+      "probabilities": {
+        "meningioma": 6.529401908039745e-09,
+        "glioma": 6.316694129565592e-13,
+        "pituitary": 1.0
+      }
+    },
+    {
+      "caption": "meningioma read as glioma (mistake)",
+      "slice_id": 561,
+      "patient": "107946",
+      "true_class": "meningioma",
+      "predicted_class": "glioma",
+      "probabilities": {
+        "meningioma": 1.7383584918206907e-06,
+        "glioma": 0.9999982118606567,
+        "pituitary": 1.4759608465975127e-11
+      }
+    }
+  ],
+  "gradcam_mask_agreement_test": {
+    "slices": 498,
+    "mean_cam_mass_fraction_inside_mask": 0.03115201020901421,
+    "median_cam_mass_fraction_inside_mask": 0.019364121229517715,
+    "mean_mask_area_fraction_chance_baseline": 0.016210150048435932,
+    "pointing_game_peak_inside_mask_rate": 0.0642570281124498,
+    "note": "Grad-CAM for the predicted class, compared with the expert tumour mask on held-out patients. Agreement is a sanity check, not proof the model reasons like a clinician."
+  }
+}
